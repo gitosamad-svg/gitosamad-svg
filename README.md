@@ -1,16 +1,14 @@
-## Hi there 👋
+# Halo, saya Gito 👋
 
-<!--
-**gitosamad-svg/gitosamad-svg** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Pembuat aplikasi Android **G.T** dari Indonesia.
 
-Here are some ideas to get you started:
+## Fokus saya
+- Lisensi aplikasi terkunci satu HP
+- VPN WireGuard
+- Proxy
+- Grup dan server aplikasi
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Produk
+Aplikasi Android G.T dengan lisensi, VPN, proxy, dan grup.
+
+Dibuat oleh Gito.
