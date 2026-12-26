@@ -11,4 +11,7 @@ Pembuat aplikasi Android **G.T** dari Indonesia.
 ## Produk
 Aplikasi Android G.T dengan lisensi, VPN, proxy, dan grup.
 
+## Jasa
+Menerima jasa pembuatan dan perbaikan aplikasi Android: [Jasa Aplikasi Android](https://github.com/gitosamad-svg/jasa-aplikasi-android)
+
 Dibuat oleh Gito.
